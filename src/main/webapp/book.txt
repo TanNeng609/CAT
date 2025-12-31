@@ -1,0 +1,8 @@
+The Great Gatsby,F. Scott Fitzgerald,10.99,image/Gatsby.jpg,5,Classic
+The Hobbit,J.R.R. Tolkien,15.00,image/hobbit.jpg,12,Fantasy
+Java Programming,John Smith,29.99,image/java.jpg,8,Education
+The Alchemist,Paulo Coelho,12.75,image/alchemist.jpg,3,Classic
+Atomic Habits,James Clear,18.50,image/habits.jpg,20,Education
+The Art of War,Sun Tzu,9.99,image/war.jpg,10,History
+Kitchen Confidential,Anthony Bourdain,14.00,image/cook.jpg,5,Recipe
+1984,George Orwell,8.50,image/1984.jpg,0,Dystopian

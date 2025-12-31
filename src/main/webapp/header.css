@@ -1,0 +1,157 @@
+.header{
+    height: 75px;
+    background-color: white;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    margin-top: 0px;
+    position: fixed;
+    top:0;
+    left: 0;
+    right: 0;
+    z-index: 100;
+}
+
+.left-section{
+
+    display: flex;
+    align-items: center;
+}
+.menu-trigger {
+    background: transparent ;
+    border: none ;
+    outline: none ;
+    padding: 0 ;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    margin-left: 30px;
+}
+.three-line-icon {
+    width: 30px;
+    height: auto;
+    display: block;
+    border: none !important;
+    background: transparent !important;
+    object-fit: contain;
+    margin-right: 10px;
+}
+
+
+.icon{
+    height: 30px;
+    cursor: pointer;
+    font-size: 24px;
+}
+
+.middle-section{
+    display: flex;
+    flex: 1;
+    margin-left: 70px;
+    margin-right: 35px;
+    justify-content: center;
+    border-radius: 50px;
+    align-items: center;
+}
+.text{
+    flex: 1;
+    height: 44px;
+    max-width: 800px;
+    width: 0;
+    font-size: 20px;
+    padding-left: 12px;
+    border-width:2px ;
+    border-color: gray;
+    box-shadow:inset 1px 2px 5px
+    rgba(0,0,0.15);
+    position: relative;
+
+
+}
+
+
+
+.text::placeholder{
+    font-size: 20px;
+    padding-left: 12px;
+}
+
+.search-button{
+    height: 25px;
+    width: 30px;
+    border-radius: 100px;
+    cursor: pointer;
+}
+.search-icon{
+    height: 50px;
+    width: 60px ;
+    box-shadow:inset 1px 2px 5px
+    rgba(0,0,0.15);
+    margin-left: -1px;
+    padding-left: 25px;
+    padding-right: 55px;
+    margin-right: 30px;
+    cursor: pointer;
+    position: relative;
+
+}
+
+
+.right-section{
+    width: 180px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-right: 24px;
+    flex-shrink: 0;
+}
+
+.cart-icon{
+    height: 48px;
+    width: 200px;
+    margin-top: 4px;
+    background-color: lightgray;
+    cursor: pointer;
+    left: -40px;
+}
+
+.cart-button{
+    height: 20px;
+    width: 20px;
+    cursor: pointer;
+}
+
+.cart-icon{
+    position: relative;
+}
+
+.search-icon .tooltip,
+.cart-icon .tooltip{
+    position: absolute;
+    background-color: gray;
+    color: white;
+    padding-top: 4px;
+    padding-bottom: 4px;
+    padding-left: 4px;
+    padding-right: 4px;
+    border-radius: 2px;
+    font-size: 12px;
+    left: 16px;
+    bottom: -30px;
+    opacity: 0;
+    transition: opacity 0.1s;
+    pointer-events: none;
+    white-space: nowrap;
+}
+
+.cart-icon .tooltip{
+    left: 35px;
+}
+
+.search-icon:hover .tooltip,
+.cart-icon:hover .tooltip{
+    opacity: 1;
+}
+
+
+
